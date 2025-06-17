@@ -1,3 +1,31 @@
 *~
 .*.sw?
 ssh-identc
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.py[cod]
+__pycache__/
+*.egg-info/
+
+# Claude
+.claude/*
+
+# Virtual environments
+venv/
+env/
+virtualenv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Build artifacts
+build/
+dist/
+*.egg
