@@ -650,7 +650,7 @@ def GetSessionTty():
   """
   try:
     fd = open("/dev/tty", "r")
-    fcntl.ioctl(fd, termios.TIOCGPGRP, "  ")
+    fcntl.ioctl(fd, termios.TIOCGPGRP, b"\0" * 4)
   except IOError:
     return None
   return fd
